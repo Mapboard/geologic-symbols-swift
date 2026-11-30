@@ -1,0 +1,2450 @@
+{
+ "bundle_format": 1,
+ "prefix": "fgdc",
+ "title": "FGDC Digital Cartographic Standard for Geologic Map Symbolization",
+ "homepage": "https://ngmdb.usgs.gov/fgdc_gds/geolsymstd.php",
+ "authority": "standard",
+ "version": "2006",
+ "part": "column",
+ "build": {
+  "commit": "b48a83a4ad361370b977ab87b307d939e623344c"
+ },
+ "items": [
+  {
+   "name": "601",
+   "kind": "pattern",
+   "title": "Gravel or conglomerate (1st option)",
+   "references": {
+    "fgdc": "601"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/601.svg"
+  },
+  {
+   "name": "602",
+   "kind": "pattern",
+   "title": "Gravel or conglomerate (2nd option)",
+   "references": {
+    "fgdc": "602"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.152,
+     "height": 54.21,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/602.svg"
+  },
+  {
+   "name": "603",
+   "kind": "pattern",
+   "title": "Crossbedded gravel or conglomerate",
+   "references": {
+    "fgdc": "603"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.039,
+     "height": 85.039,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/603.svg"
+  },
+  {
+   "name": "605",
+   "kind": "pattern",
+   "title": "Breccia (1st option)",
+   "references": {
+    "fgdc": "605"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/605.svg"
+  },
+  {
+   "name": "606",
+   "kind": "pattern",
+   "title": "Breccia (2nd option)",
+   "references": {
+    "fgdc": "606"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/606.svg"
+  },
+  {
+   "name": "607",
+   "kind": "pattern",
+   "title": "Massive sand or sandstone",
+   "references": {
+    "fgdc": "607"
+   },
+   "pattern": {
+    "tile": {
+     "width": 49.68,
+     "height": 49.68,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/607.svg"
+  },
+  {
+   "name": "608",
+   "kind": "pattern",
+   "title": "Bedded sand or sandstone",
+   "references": {
+    "fgdc": "608"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/608.svg"
+  },
+  {
+   "name": "609",
+   "kind": "pattern",
+   "title": "Crossbedded sand or sandstone (1st option)",
+   "references": {
+    "fgdc": "609"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.039,
+     "height": 85.039,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/609.svg"
+  },
+  {
+   "name": "610",
+   "kind": "pattern",
+   "title": "Crossbedded sand or sandstone (2nd option)",
+   "references": {
+    "fgdc": "610"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.0,
+     "height": 54.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/610.svg"
+  },
+  {
+   "name": "611",
+   "kind": "pattern",
+   "title": "Ripple-bedded sand or sandstone",
+   "references": {
+    "fgdc": "611"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/611.svg"
+  },
+  {
+   "name": "612",
+   "kind": "pattern",
+   "title": "Argillaceous or shaly sandstone",
+   "references": {
+    "fgdc": "612"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/612.svg"
+  },
+  {
+   "name": "613",
+   "kind": "pattern",
+   "title": "Calcareous sandstone",
+   "references": {
+    "fgdc": "613"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/613.svg"
+  },
+  {
+   "name": "614",
+   "kind": "pattern",
+   "title": "Dolomitic sandstone",
+   "references": {
+    "fgdc": "614"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/614.svg"
+  },
+  {
+   "name": "616",
+   "kind": "pattern",
+   "title": "Silt, siltstone, or shaly silt",
+   "references": {
+    "fgdc": "616"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/616.svg"
+  },
+  {
+   "name": "617",
+   "kind": "pattern",
+   "title": "Calcareous siltstone",
+   "references": {
+    "fgdc": "617"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/617.svg"
+  },
+  {
+   "name": "618",
+   "kind": "pattern",
+   "title": "Dolomitic siltstone",
+   "references": {
+    "fgdc": "618"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/618.svg"
+  },
+  {
+   "name": "619",
+   "kind": "pattern",
+   "title": "Sandy or silty shale",
+   "references": {
+    "fgdc": "619"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.584,
+     "height": 53.583,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/619.svg"
+  },
+  {
+   "name": "620",
+   "kind": "pattern",
+   "title": "Clay or clay shale",
+   "references": {
+    "fgdc": "620"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.584,
+     "height": 53.584,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/620.svg"
+  },
+  {
+   "name": "621",
+   "kind": "pattern",
+   "title": "Cherty shale",
+   "references": {
+    "fgdc": "621"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.584,
+     "height": 53.584,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/621.svg"
+  },
+  {
+   "name": "622",
+   "kind": "pattern",
+   "title": "Dolomitic shale",
+   "references": {
+    "fgdc": "622"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.584,
+     "height": 53.584,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/622.svg"
+  },
+  {
+   "name": "623",
+   "kind": "pattern",
+   "title": "Calcareous shale or marl",
+   "references": {
+    "fgdc": "623"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.584,
+     "height": 53.584,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/623.svg"
+  },
+  {
+   "name": "624",
+   "kind": "pattern",
+   "title": "Carbonaceous shale",
+   "references": {
+    "fgdc": "624"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/624.svg"
+  },
+  {
+   "name": "625",
+   "kind": "pattern",
+   "title": "Oil shale",
+   "references": {
+    "fgdc": "625"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/625.svg"
+  },
+  {
+   "name": "626",
+   "kind": "pattern",
+   "title": "Chalk",
+   "references": {
+    "fgdc": "626"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/626.svg"
+  },
+  {
+   "name": "627",
+   "kind": "pattern",
+   "title": "Limestone",
+   "references": {
+    "fgdc": "627"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/627.svg"
+  },
+  {
+   "name": "628",
+   "kind": "pattern",
+   "title": "Clastic limestone",
+   "references": {
+    "fgdc": "628"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/628.svg"
+  },
+  {
+   "name": "629",
+   "kind": "pattern",
+   "title": "Fossiliferous clastic limestone",
+   "references": {
+    "fgdc": "629"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/629.svg"
+  },
+  {
+   "name": "630",
+   "kind": "pattern",
+   "title": "Nodular or irregularly bedded limestone",
+   "references": {
+    "fgdc": "630"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.223,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/630.svg"
+  },
+  {
+   "name": "631",
+   "kind": "pattern",
+   "title": "Limestone, irregular (burrow?) fillings of saccharoidal dolomite",
+   "references": {
+    "fgdc": "631"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/631.svg"
+  },
+  {
+   "name": "632",
+   "kind": "pattern",
+   "title": "Crossbedded limestone",
+   "references": {
+    "fgdc": "632"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.04,
+     "height": 85.039,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/632.svg"
+  },
+  {
+   "name": "633",
+   "kind": "pattern",
+   "title": "Cherty crossbedded limestone",
+   "references": {
+    "fgdc": "633"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.04,
+     "height": 85.039,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/633.svg"
+  },
+  {
+   "name": "634",
+   "kind": "pattern",
+   "title": "Cherty and sandy crossbedded clastic limestone",
+   "references": {
+    "fgdc": "634"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.0,
+     "height": 54.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/634.svg"
+  },
+  {
+   "name": "635",
+   "kind": "pattern",
+   "title": "Oolitic limestone",
+   "references": {
+    "fgdc": "635"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/635.svg"
+  },
+  {
+   "name": "636",
+   "kind": "pattern",
+   "title": "Sandy limestone",
+   "references": {
+    "fgdc": "636"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/636.svg"
+  },
+  {
+   "name": "637",
+   "kind": "pattern",
+   "title": "Silty limestone",
+   "references": {
+    "fgdc": "637"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.242,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/637.svg"
+  },
+  {
+   "name": "638",
+   "kind": "pattern",
+   "title": "Argillaceous or shaly limestone",
+   "references": {
+    "fgdc": "638"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.242,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/638.svg"
+  },
+  {
+   "name": "639",
+   "kind": "pattern",
+   "title": "Cherty limestone (1st option)",
+   "references": {
+    "fgdc": "639"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/639.svg"
+  },
+  {
+   "name": "640",
+   "kind": "pattern",
+   "title": "Cherty limestone (2nd option)",
+   "references": {
+    "fgdc": "640"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/640.svg"
+  },
+  {
+   "name": "641",
+   "kind": "pattern",
+   "title": "Dolomitic limestone, limy dolostone, or limy dolomite",
+   "references": {
+    "fgdc": "641"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/641.svg"
+  },
+  {
+   "name": "642",
+   "kind": "pattern",
+   "title": "Dolostone or dolomite",
+   "references": {
+    "fgdc": "642"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/642.svg"
+  },
+  {
+   "name": "643",
+   "kind": "pattern",
+   "title": "Cross-bedded dolostone or dolomite",
+   "references": {
+    "fgdc": "643"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.0,
+     "height": 54.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/643.svg"
+  },
+  {
+   "name": "644",
+   "kind": "pattern",
+   "title": "Oolitic dolostone or dolomite",
+   "references": {
+    "fgdc": "644"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/644.svg"
+  },
+  {
+   "name": "645",
+   "kind": "pattern",
+   "title": "Sandy dolostone or dolomite",
+   "references": {
+    "fgdc": "645"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/645.svg"
+  },
+  {
+   "name": "646",
+   "kind": "pattern",
+   "title": "Silty dolostone or dolomite",
+   "references": {
+    "fgdc": "646"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/646.svg"
+  },
+  {
+   "name": "647",
+   "kind": "pattern",
+   "title": "Argillaceous or shaly dolostone or dolomite",
+   "references": {
+    "fgdc": "647"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/647.svg"
+  },
+  {
+   "name": "648",
+   "kind": "pattern",
+   "title": "Cherty dolostone or dolomite",
+   "references": {
+    "fgdc": "648"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/648.svg"
+  },
+  {
+   "name": "649",
+   "kind": "pattern",
+   "title": "Bedded chert (1st option)",
+   "references": {
+    "fgdc": "649"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/649.svg"
+  },
+  {
+   "name": "650",
+   "kind": "pattern",
+   "title": "Bedded chert (2nd option)",
+   "references": {
+    "fgdc": "650"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.126,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/650.svg"
+  },
+  {
+   "name": "651",
+   "kind": "pattern",
+   "title": "Fossiliferous bedded chert",
+   "references": {
+    "fgdc": "651"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.126,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/651.svg"
+  },
+  {
+   "name": "652",
+   "kind": "pattern",
+   "title": "Fossiliferous rock",
+   "references": {
+    "fgdc": "652"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/652.svg"
+  },
+  {
+   "name": "653",
+   "kind": "pattern",
+   "title": "Diatomaceous rock",
+   "references": {
+    "fgdc": "653"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/653.svg"
+  },
+  {
+   "name": "654",
+   "kind": "pattern",
+   "title": "Subgraywacke",
+   "references": {
+    "fgdc": "654"
+   },
+   "pattern": {
+    "tile": {
+     "width": 46.75,
+     "height": 46.75,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/654.svg"
+  },
+  {
+   "name": "655",
+   "kind": "pattern",
+   "title": "Cross-bedded subgraywacke",
+   "references": {
+    "fgdc": "655"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.039,
+     "height": 85.039,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/655.svg"
+  },
+  {
+   "name": "656",
+   "kind": "pattern",
+   "title": "Ripple-bedded subgraywacke",
+   "references": {
+    "fgdc": "656"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/656.svg"
+  },
+  {
+   "name": "657",
+   "kind": "pattern",
+   "title": "Peat",
+   "references": {
+    "fgdc": "657"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/657.svg"
+  },
+  {
+   "name": "658",
+   "kind": "pattern",
+   "title": "Coal",
+   "references": {
+    "fgdc": "658"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/658.svg"
+  },
+  {
+   "name": "659",
+   "kind": "pattern",
+   "title": "Bony coal or impure coal",
+   "references": {
+    "fgdc": "659"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/659.svg"
+  },
+  {
+   "name": "660",
+   "kind": "pattern",
+   "title": "Underclay",
+   "references": {
+    "fgdc": "660"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/660.svg"
+  },
+  {
+   "name": "661",
+   "kind": "pattern",
+   "title": "Flint clay",
+   "references": {
+    "fgdc": "661"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/661.svg"
+  },
+  {
+   "name": "662",
+   "kind": "pattern",
+   "title": "Bentonite",
+   "references": {
+    "fgdc": "662"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/662.svg"
+  },
+  {
+   "name": "663",
+   "kind": "pattern",
+   "title": "Glauconite",
+   "references": {
+    "fgdc": "663"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/663.svg"
+  },
+  {
+   "name": "664",
+   "kind": "pattern",
+   "title": "Limonite",
+   "references": {
+    "fgdc": "664"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/664.svg"
+  },
+  {
+   "name": "665",
+   "kind": "pattern",
+   "title": "Siderite",
+   "references": {
+    "fgdc": "665"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/665.svg"
+  },
+  {
+   "name": "666",
+   "kind": "pattern",
+   "title": "Phosphatic-nodular rock",
+   "references": {
+    "fgdc": "666"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.978,
+     "height": 53.978,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/666.svg"
+  },
+  {
+   "name": "667",
+   "kind": "pattern",
+   "title": "Gypsum",
+   "references": {
+    "fgdc": "667"
+   },
+   "pattern": {
+    "tile": {
+     "width": 38.863,
+     "height": 38.864,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/667.svg"
+  },
+  {
+   "name": "668",
+   "kind": "pattern",
+   "title": "Salt",
+   "references": {
+    "fgdc": "668"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/668.svg"
+  },
+  {
+   "name": "669",
+   "kind": "pattern",
+   "title": "Interbedded sandstone and siltstone",
+   "references": {
+    "fgdc": "669"
+   },
+   "pattern": {
+    "tile": {
+     "width": 46.75,
+     "height": 46.75,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/669.svg"
+  },
+  {
+   "name": "670",
+   "kind": "pattern",
+   "title": "Interbedded sandstone and shale",
+   "references": {
+    "fgdc": "670"
+   },
+   "pattern": {
+    "tile": {
+     "width": 46.75,
+     "height": 46.75,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/670.svg"
+  },
+  {
+   "name": "671",
+   "kind": "pattern",
+   "title": "Interbedded ripple-bedded sandstone and shale",
+   "references": {
+    "fgdc": "671"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/671.svg"
+  },
+  {
+   "name": "672",
+   "kind": "pattern",
+   "title": "Interbedded shale and silty limestone (shale dominant)",
+   "references": {
+    "fgdc": "672"
+   },
+   "pattern": {
+    "tile": {
+     "width": 44.667,
+     "height": 44.667,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/672.svg"
+  },
+  {
+   "name": "673",
+   "kind": "pattern",
+   "title": "Interbedded shale and limestone (shale dominant) (1st option)",
+   "references": {
+    "fgdc": "673"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.584,
+     "height": 53.584,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/673.svg"
+  },
+  {
+   "name": "674",
+   "kind": "pattern",
+   "title": "Interbedded shale and limestone (shale dominant) (2nd option)",
+   "references": {
+    "fgdc": "674"
+   },
+   "pattern": {
+    "tile": {
+     "width": 44.667,
+     "height": 44.667,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/674.svg"
+  },
+  {
+   "name": "675",
+   "kind": "pattern",
+   "title": "Interbedded calcareous shale and limestone (shale dominant)",
+   "references": {
+    "fgdc": "675"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.584,
+     "height": 53.584,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/675.svg"
+  },
+  {
+   "name": "676",
+   "kind": "pattern",
+   "title": "Interbedded silty limestone and shale",
+   "references": {
+    "fgdc": "676"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/676.svg"
+  },
+  {
+   "name": "677",
+   "kind": "pattern",
+   "title": "Interbedded limestone and shale (1st option)",
+   "references": {
+    "fgdc": "677"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/677.svg"
+  },
+  {
+   "name": "678",
+   "kind": "pattern",
+   "title": "Interbedded limestone and shale (2nd option)",
+   "references": {
+    "fgdc": "678"
+   },
+   "pattern": {
+    "tile": {
+     "width": 48.712,
+     "height": 48.712,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/678.svg"
+  },
+  {
+   "name": "679",
+   "kind": "pattern",
+   "title": "Interbedded limestone and shale (limestone dominant)",
+   "references": {
+    "fgdc": "679"
+   },
+   "pattern": {
+    "tile": {
+     "width": 48.712,
+     "height": 48.712,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/679.svg"
+  },
+  {
+   "name": "680",
+   "kind": "pattern",
+   "title": "Interbedded limestone and calcareous shale",
+   "references": {
+    "fgdc": "680"
+   },
+   "pattern": {
+    "tile": {
+     "width": 48.712,
+     "height": 48.712,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/680.svg"
+  },
+  {
+   "name": "681",
+   "kind": "pattern",
+   "title": "Till or diamicton (1st option)",
+   "references": {
+    "fgdc": "681"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/681.svg"
+  },
+  {
+   "name": "682",
+   "kind": "pattern",
+   "title": "Till or diamicton (2nd option)",
+   "references": {
+    "fgdc": "682"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/682.svg"
+  },
+  {
+   "name": "683",
+   "kind": "pattern",
+   "title": "Till or diamicton (3rd option)",
+   "references": {
+    "fgdc": "683"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/683.svg"
+  },
+  {
+   "name": "684",
+   "kind": "pattern",
+   "title": "Loess (1st option)",
+   "references": {
+    "fgdc": "684"
+   },
+   "pattern": {
+    "tile": {
+     "width": 41.881,
+     "height": 41.882,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/684.svg"
+  },
+  {
+   "name": "685",
+   "kind": "pattern",
+   "title": "Loess (2nd option)",
+   "references": {
+    "fgdc": "685"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.126,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/685.svg"
+  },
+  {
+   "name": "686",
+   "kind": "pattern",
+   "title": "Loess (3rd option)",
+   "references": {
+    "fgdc": "686"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.125,
+     "height": 54.125,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/686.svg"
+  },
+  {
+   "name": "701",
+   "kind": "pattern",
+   "title": "Metamorphism",
+   "references": {
+    "fgdc": "701"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.875,
+     "height": 85.875,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/701.svg"
+  },
+  {
+   "name": "702",
+   "kind": "pattern",
+   "title": "Quartzite",
+   "references": {
+    "fgdc": "702"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.0,
+     "height": 54.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/702.svg"
+  },
+  {
+   "name": "703",
+   "kind": "pattern",
+   "title": "Slate",
+   "references": {
+    "fgdc": "703"
+   },
+   "pattern": {
+    "tile": {
+     "width": 72.0,
+     "height": 71.999,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/703.svg"
+  },
+  {
+   "name": "704",
+   "kind": "pattern",
+   "title": "Schistose or gneissoid granite",
+   "references": {
+    "fgdc": "704"
+   },
+   "pattern": {
+    "tile": {
+     "width": 58.851,
+     "height": 58.851,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/704.svg"
+  },
+  {
+   "name": "705",
+   "kind": "pattern",
+   "title": "Schist",
+   "references": {
+    "fgdc": "705"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.5,
+     "height": 53.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/705.svg"
+  },
+  {
+   "name": "706",
+   "kind": "pattern",
+   "title": "Contorted schist",
+   "references": {
+    "fgdc": "706"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.5,
+     "height": 53.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/706.svg"
+  },
+  {
+   "name": "707",
+   "kind": "pattern",
+   "title": "Schist and gneiss",
+   "references": {
+    "fgdc": "707"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.167,
+     "height": 54.167,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/707.svg"
+  },
+  {
+   "name": "708",
+   "kind": "pattern",
+   "title": "Gneiss",
+   "references": {
+    "fgdc": "708"
+   },
+   "pattern": {
+    "tile": {
+     "width": 52.75,
+     "height": 52.75,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/708.svg"
+  },
+  {
+   "name": "709",
+   "kind": "pattern",
+   "title": "Contorted gneiss",
+   "references": {
+    "fgdc": "709"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.75,
+     "height": 53.75,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/709.svg"
+  },
+  {
+   "name": "710",
+   "kind": "pattern",
+   "title": "Soapstone, talc, or serpentinite",
+   "references": {
+    "fgdc": "710"
+   },
+   "pattern": {
+    "tile": {
+     "width": 49.708,
+     "height": 49.708,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/710.svg"
+  },
+  {
+   "name": "711",
+   "kind": "pattern",
+   "title": "Tuffaceous rock",
+   "references": {
+    "fgdc": "711"
+   },
+   "pattern": {
+    "tile": {
+     "width": 46.0,
+     "height": 46.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/711.svg"
+  },
+  {
+   "name": "712",
+   "kind": "pattern",
+   "title": "Crystal tuff",
+   "references": {
+    "fgdc": "712"
+   },
+   "pattern": {
+    "tile": {
+     "width": 46.0,
+     "height": 46.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/712.svg"
+  },
+  {
+   "name": "713",
+   "kind": "pattern",
+   "title": "Devitrified tuff",
+   "references": {
+    "fgdc": "713"
+   },
+   "pattern": {
+    "tile": {
+     "width": 68.982,
+     "height": 68.982,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/713.svg"
+  },
+  {
+   "name": "714",
+   "kind": "pattern",
+   "title": "Volcanic breccia and tuff",
+   "references": {
+    "fgdc": "714"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.75,
+     "height": 53.75,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/714.svg"
+  },
+  {
+   "name": "715",
+   "kind": "pattern",
+   "title": "Volcanic breccia or agglomerate",
+   "references": {
+    "fgdc": "715"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.25,
+     "height": 54.25,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/715.svg"
+  },
+  {
+   "name": "716",
+   "kind": "pattern",
+   "title": "Zeolitic rock",
+   "references": {
+    "fgdc": "716"
+   },
+   "pattern": {
+    "tile": {
+     "width": 46.0,
+     "height": 46.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/716.svg"
+  },
+  {
+   "name": "717",
+   "kind": "pattern",
+   "title": "Basaltic flows",
+   "references": {
+    "fgdc": "717"
+   },
+   "pattern": {
+    "tile": {
+     "width": 65.242,
+     "height": 65.24,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/717.svg"
+  },
+  {
+   "name": "719",
+   "kind": "pattern",
+   "title": "Granite (2nd option)",
+   "references": {
+    "fgdc": "719"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.875,
+     "height": 85.875,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/719.svg"
+  },
+  {
+   "name": "720",
+   "kind": "pattern",
+   "title": "Banded igneous rock",
+   "references": {
+    "fgdc": "720"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.333,
+     "height": 54.333,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/720.svg"
+  },
+  {
+   "name": "721",
+   "kind": "pattern",
+   "title": "Igneous rock (1st option)",
+   "references": {
+    "fgdc": "721"
+   },
+   "pattern": {
+    "tile": {
+     "width": 80.559,
+     "height": 80.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/721.svg"
+  },
+  {
+   "name": "722",
+   "kind": "pattern",
+   "title": "Igneous rock (2nd option)",
+   "references": {
+    "fgdc": "722"
+   },
+   "pattern": {
+    "tile": {
+     "width": 80.559,
+     "height": 80.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/722.svg"
+  },
+  {
+   "name": "723",
+   "kind": "pattern",
+   "title": "Igneous rock (3rd option)",
+   "references": {
+    "fgdc": "723"
+   },
+   "pattern": {
+    "tile": {
+     "width": 80.559,
+     "height": 80.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/723.svg"
+  },
+  {
+   "name": "724",
+   "kind": "pattern",
+   "title": "Igneous rock (4th option)",
+   "references": {
+    "fgdc": "724"
+   },
+   "pattern": {
+    "tile": {
+     "width": 80.559,
+     "height": 80.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/724.svg"
+  },
+  {
+   "name": "725",
+   "kind": "pattern",
+   "title": "Igneous rock (5th option)",
+   "references": {
+    "fgdc": "725"
+   },
+   "pattern": {
+    "tile": {
+     "width": 80.559,
+     "height": 80.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/725.svg"
+  },
+  {
+   "name": "726",
+   "kind": "pattern",
+   "title": "Igneous rock (6th option)",
+   "references": {
+    "fgdc": "726"
+   },
+   "pattern": {
+    "tile": {
+     "width": 86.25,
+     "height": 86.25,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/726.svg"
+  },
+  {
+   "name": "727",
+   "kind": "pattern",
+   "title": "Igneous rock (7th option)",
+   "references": {
+    "fgdc": "727"
+   },
+   "pattern": {
+    "tile": {
+     "width": 80.559,
+     "height": 80.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/727.svg"
+  },
+  {
+   "name": "728",
+   "kind": "pattern",
+   "title": "Igneous rock (8th option)",
+   "references": {
+    "fgdc": "728"
+   },
+   "pattern": {
+    "tile": {
+     "width": 85.058,
+     "height": 85.042,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/728.svg"
+  },
+  {
+   "name": "729",
+   "kind": "pattern",
+   "title": "Porphyritic rock (1st option)",
+   "references": {
+    "fgdc": "729"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.25,
+     "height": 54.25,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/729.svg"
+  },
+  {
+   "name": "730",
+   "kind": "pattern",
+   "title": "Porphyritic rock (2nd option)",
+   "references": {
+    "fgdc": "730"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.0,
+     "height": 54.0,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/730.svg"
+  },
+  {
+   "name": "731",
+   "kind": "pattern",
+   "title": "Vitrophyre",
+   "references": {
+    "fgdc": "731"
+   },
+   "pattern": {
+    "tile": {
+     "width": 43.334,
+     "height": 43.334,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/731.svg"
+  },
+  {
+   "name": "732",
+   "kind": "pattern",
+   "title": "Quartz",
+   "references": {
+    "fgdc": "732"
+   },
+   "pattern": {
+    "tile": {
+     "width": 53.667,
+     "height": 53.667,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/732.svg"
+  },
+  {
+   "name": "733",
+   "kind": "pattern",
+   "title": "Ore",
+   "references": {
+    "fgdc": "733"
+   },
+   "pattern": {
+    "tile": {
+     "width": 54.5,
+     "height": 54.5,
+     "units": "pt"
+    },
+    "recolorable": true
+   },
+   "license": "CC0-1.0",
+   "provenance": {
+    "source": "geologic-patterns"
+   },
+   "file": "patterns/733.svg"
+  }
+ ]
+}

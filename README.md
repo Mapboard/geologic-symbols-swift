@@ -5,7 +5,8 @@ patterns, and collections of your own — and draws them with CoreGraphics at an
 The Swift counterpart of the `@geologic` web packages, developed alongside the collections in
 *geology-visualization-standard*, where this repository is a submodule.
 
-The package is code only. Symbol data comes as **collection bundles**, which an app includes as resources.
+Symbol data comes as **collection bundles**. The package ships the published collections as products of their own,
+so an app takes only the data it uses, and can add bundles of its own.
 
 ## Install
 
@@ -15,22 +16,36 @@ Swift Package Manager, iOS 15 / macOS 12 or later:
 .package(url: "https://github.com/Mapboard/geologic-symbols-swift.git", branch: "main")
 ```
 
-and depend on the `GeologicSymbols` product.
+and depend on the `GeologicSymbols` product, plus the collections the app ships:
+
+| Product | Type | Bundles | Licence |
+|---|---|---|---|
+| `GeologicSymbolsGeo` | `GeoCollection` | `geo` (lines and their decoration glyphs) | CC0-1.0 |
+| `GeologicSymbolsFGDC` | `FGDCCollection` | `fgdc.map`, `fgdc.column` | patterns CC0-1.0; point symbols GPL-3.0 (see below) |
+| `GeologicSymbolsGMT` | `GMTCollection` | `gmt` | LGPL-3.0-or-later |
+
+A product that no target depends on isn't built or shipped, though SwiftPM still downloads the whole repository.
 
 ## Collection bundles
 
 A bundle is a directory, `<prefix>.geolsym/`, holding `collection.json` and one SVG per symbol under `patterns/` and
 `glyphs/`. A collection may come in parts, `<prefix>.<part>.geolsym/`, which keep its prefix and are merged by
 `CatalogSet`: FGDC is `fgdc.map` (map-unit patterns and point symbols) and `fgdc.column` (lithology patterns).
-Build them in geology-visualization-standard, then copy the ones the app needs:
+
+The bundles under `Sources/GeologicSymbols<Collection>/Bundles` are built and checked in geology-visualization-standard,
+which exports them here; don't edit them in this repository:
 
 ```sh
-yarn bundles                    # dist/bundles/*.geolsym, each drawn with this package to check it
+yarn swift-bundles              # in geology-visualization-standard: export geo, fgdc, gmt, draw each, copy here
 ```
 
-Add the folder to the app target as a folder reference, so the bundles keep their directory structure, and commit
-it: each collection update is then a reviewable diff, pinned to the version of this package that reads it. A
-bundle's `bundle_format` is checked on load; one newer than the reader throws `CollectionBundleError.unsupportedFormat`.
+Each bundle's `collection.json` records the commit it was built from (`build`). Shipping data and reader together
+pins each collection to the code that reads it. A bundle's `bundle_format` is checked on load; one newer than the
+reader throws `CollectionBundleError.unsupportedFormat`.
+
+Bundles of your own (a collection made for one map, say) load the same way, from any folder: add it to the app as a
+folder reference, so the bundles keep their directory structure, and pass it to `CatalogSet(directory:)` or merge
+its `CollectionBundle.bundles(in:)` with a product's `bundles()`.
 
 Licences are recorded in each `collection.json`, per item where they differ. Check them before shipping: in the
 FGDC bundle the fill patterns are CC0, but the point symbols come from a digitisation declared GPL-3.0 (the FGDC
@@ -41,8 +56,10 @@ artwork itself is public domain). The GMT bundle is LGPL-3.0-or-later.
 ```swift
 import GeologicSymbols
 
-let folder = Bundle.main.url(forResource: "Symbols", withExtension: nil)!
-let symbols = try CatalogSet(directory: folder)
+import GeologicSymbolsFGDC
+import GeologicSymbolsGeo
+
+let symbols = try CatalogSet(collections: [GeoCollection.self, FGDCCollection.self])
 
 symbols.resolve("fgdc:607")?.item.title         // "Pattern 607"
 symbols.find("Sandstone", kind: .pattern)        // match a stored label
@@ -114,4 +131,5 @@ from the parent repository.
 
 ## License
 
-MIT. Collection bundles carry their own licences.
+The code is MIT. The collection bundles (`Sources/GeologicSymbols<Collection>/Bundles`) are not covered by the
+MIT licence: each carries its own, recorded in its `collection.json` and per item where they differ.

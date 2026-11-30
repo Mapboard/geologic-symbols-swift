@@ -1,0 +1,1677 @@
+{
+ "bundle_format": 1,
+ "prefix": "geo",
+ "title": "Geologic symbols",
+ "description": "The curated collection the reference leads with. Its lines are composed from line-decoration glyphs; patterns and points join it as they are curated.",
+ "authority": "community",
+ "version": "0.1.0",
+ "license": "CC0-1.0",
+ "groups": {
+  "contacts": {
+   "title": "Contacts, key beds and dikes",
+   "kind": "line"
+  },
+  "faults": {
+   "title": "Faults",
+   "kind": "line"
+  },
+  "geophysical-boundaries": {
+   "title": "Geophysical boundaries",
+   "kind": "line"
+  },
+  "lineaments": {
+   "title": "Lineaments and joints",
+   "kind": "line"
+  },
+  "folds": {
+   "title": "Folds",
+   "kind": "line"
+  },
+  "contours": {
+   "title": "Contours",
+   "kind": "line"
+  },
+  "glacial": {
+   "title": "Glacial and periglacial features",
+   "kind": "line"
+  },
+  "line-decorations": {
+   "title": "Line decorations",
+   "kind": "glyph"
+  }
+ },
+ "line_defaults": {
+  "dash": {
+   "approximate": [
+    8,
+    2.5
+   ],
+   "inferred": [
+    4,
+    2.5
+   ],
+   "concealed": [
+    0.5,
+    2.5
+   ]
+  },
+  "questionable": {
+   "glyph": "line-decorations:query",
+   "interval": 37.5,
+   "offset": -2
+  }
+ },
+ "build": {
+  "commit": "b48a83a4ad361370b977ab87b307d939e623344c"
+ },
+ "items": [
+  {
+   "name": "ball-and-bar",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Ball and bar",
+   "glyph": {
+    "size": {
+     "width": 6.375,
+     "height": 6.375,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-10.2 -10.2 20.4 20.4",
+   "file": "glyphs/line-decorations/ball-and-bar.svg"
+  },
+  {
+   "name": "half-circle",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Half circle",
+   "glyph": {
+    "size": {
+     "width": 4.188,
+     "height": 4.188,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-6.7 -6.7 13.4 13.4",
+   "file": "glyphs/line-decorations/half-circle.svg"
+  },
+  {
+   "name": "rectangle",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Rectangle",
+   "glyph": {
+    "size": {
+     "width": 4.188,
+     "height": 4.188,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-6.7 -6.7 13.4 13.4",
+   "file": "glyphs/line-decorations/rectangle.svg"
+  },
+  {
+   "name": "half-arrows-right",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Half arrows right",
+   "glyph": {
+    "size": {
+     "width": 10.313,
+     "height": 10.313,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-16.5 -16.5 33 33",
+   "file": "glyphs/line-decorations/half-arrows-right.svg"
+  },
+  {
+   "name": "half-arrows-left",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Half arrows left",
+   "glyph": {
+    "size": {
+     "width": 10.313,
+     "height": 10.313,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-16.5 -16.5 33 33",
+   "file": "glyphs/line-decorations/half-arrows-left.svg"
+  },
+  {
+   "name": "sawtooth",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Sawtooth",
+   "glyph": {
+    "size": {
+     "width": 5.563,
+     "height": 5.563,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-8.9 -8.9 17.8 17.8",
+   "file": "glyphs/line-decorations/sawtooth.svg"
+  },
+  {
+   "name": "bar",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Bar",
+   "glyph": {
+    "size": {
+     "width": 4.875,
+     "height": 4.875,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-7.8 -7.8 15.6 15.6",
+   "file": "glyphs/line-decorations/bar.svg"
+  },
+  {
+   "name": "hachure",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Hachure",
+   "glyph": {
+    "size": {
+     "width": 4.188,
+     "height": 4.188,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-6.7 -6.7 13.4 13.4",
+   "file": "glyphs/line-decorations/hachure.svg"
+  },
+  {
+   "name": "fold-arrows-out",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Fold arrows out",
+   "glyph": {
+    "size": {
+     "width": 10.625,
+     "height": 10.625,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-17 -17 34 34",
+   "file": "glyphs/line-decorations/fold-arrows-out.svg"
+  },
+  {
+   "name": "fold-arrows-out-open",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Fold arrows out open",
+   "glyph": {
+    "size": {
+     "width": 10.625,
+     "height": 10.625,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-17 -17 34 34",
+   "file": "glyphs/line-decorations/fold-arrows-out-open.svg"
+  },
+  {
+   "name": "fold-arrows-out-asymmetric",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Fold arrows out asymmetric",
+   "glyph": {
+    "size": {
+     "width": 10.625,
+     "height": 10.625,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-17 -17 34 34",
+   "file": "glyphs/line-decorations/fold-arrows-out-asymmetric.svg"
+  },
+  {
+   "name": "fold-arrows-in",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Fold arrows in",
+   "glyph": {
+    "size": {
+     "width": 10.625,
+     "height": 10.625,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-17 -17 34 34",
+   "file": "glyphs/line-decorations/fold-arrows-in.svg"
+  },
+  {
+   "name": "fold-arrows-in-open",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Fold arrows in open",
+   "glyph": {
+    "size": {
+     "width": 10.625,
+     "height": 10.625,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-17 -17 34 34",
+   "file": "glyphs/line-decorations/fold-arrows-in-open.svg"
+  },
+  {
+   "name": "fold-arrows-in-asymmetric",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Fold arrows in asymmetric",
+   "glyph": {
+    "size": {
+     "width": 10.625,
+     "height": 10.625,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-17 -17 34 34",
+   "file": "glyphs/line-decorations/fold-arrows-in-asymmetric.svg"
+  },
+  {
+   "name": "monocline-arrows",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Monocline arrows",
+   "glyph": {
+    "size": {
+     "width": 10.625,
+     "height": 10.625,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-17 -17 34 34",
+   "file": "glyphs/line-decorations/monocline-arrows.svg"
+  },
+  {
+   "name": "tick",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Tick",
+   "glyph": {
+    "size": {
+     "width": 2.713,
+     "height": 2.713,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-4.34 -4.34 8.68 8.68",
+   "file": "glyphs/line-decorations/tick.svg"
+  },
+  {
+   "name": "dot",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Dot",
+   "glyph": {
+    "size": {
+     "width": 1.431,
+     "height": 1.431,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-2.29 -2.29 4.58 4.58",
+   "file": "glyphs/line-decorations/dot.svg"
+  },
+  {
+   "name": "chevron",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Chevron",
+   "glyph": {
+    "size": {
+     "width": 5.025,
+     "height": 5.025,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-8.04 -8.04 16.08 16.08",
+   "file": "glyphs/line-decorations/chevron.svg"
+  },
+  {
+   "name": "query",
+   "group": "line-decorations",
+   "kind": "glyph",
+   "title": "Query mark",
+   "description": "Drawn along lines whose identity or existence is questionable.",
+   "glyph": {
+    "size": {
+     "width": 3.4,
+     "height": 3.4,
+     "units": "mm"
+    }
+   },
+   "viewBox": "-5.5 -5.5 11 11",
+   "file": "glyphs/line-decorations/query.svg"
+  },
+  {
+   "name": "contact",
+   "group": "contacts",
+   "kind": "line",
+   "title": "Contact",
+   "references": {
+    "fgdc": "1.1.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "1.1",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.15
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "internal-contact",
+   "group": "contacts",
+   "kind": "line",
+   "title": "Internal contact",
+   "references": {
+    "fgdc": "1.1.9"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate"
+    ],
+    "fgdc": {
+     "family": "1.1",
+     "start": {
+      "1": 9
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.15
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "key-bed",
+   "group": "contacts",
+   "kind": "line",
+   "title": "Key bed",
+   "references": {
+    "fgdc": "1.2.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "1.2",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.2
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "dike",
+   "group": "contacts",
+   "kind": "line",
+   "title": "Dike",
+   "references": {
+    "fgdc": "1.3.1"
+   },
+   "line": {
+    "ink": "#ed1c24",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "1.3",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Fault (generic; high-angle or unspecified)",
+   "references": {
+    "fgdc": "2.1.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "2.1",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "normal-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Normal fault",
+   "description": "Ball and bar on downthrown block",
+   "references": {
+    "fgdc": "2.2.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "2.2",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:ball-and-bar",
+       "interval": 12.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "low-angle-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Low-angle fault (sense of slip unspecified)",
+   "description": "Half-circles on upper plate",
+   "references": {
+    "fgdc": "2.3.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "2.3",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:half-circle",
+       "interval": 6.875
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "reverse-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Reverse fault",
+   "description": "Rectangles on upthrown block",
+   "references": {
+    "fgdc": "2.4.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "2.4",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:rectangle",
+       "interval": 12.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "right-lateral-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Strike-slip fault, right-lateral",
+   "description": "Arrows show relative motion",
+   "references": {
+    "fgdc": "2.6.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "2.6",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:half-arrows-right",
+       "interval": 18.75
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "left-lateral-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Strike-slip fault, left-lateral",
+   "description": "Arrows show relative motion",
+   "references": {
+    "fgdc": "2.6.9"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "2.6",
+     "start": {
+      "1": 9
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:half-arrows-left",
+       "interval": 18.75
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "thrust-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Thrust fault",
+   "description": "Sawteeth on upper (tectonically higher) plate",
+   "references": {
+    "fgdc": "2.8.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "2.8",
+     "start": {
+      "1": 1,
+      "2": 9
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:sawtooth",
+       "interval": 5.625
+      }
+     }
+    ],
+    "options": {
+     "2": {
+      "layers": [
+       {
+        "stroke": {
+         "width": 0.375
+        }
+       },
+       {
+        "place": {
+         "glyph": "line-decorations:sawtooth",
+         "interval": 11.25
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "overturned-thrust-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Overturned thrust fault",
+   "description": "Bars on tectonically higher plate",
+   "references": {
+    "fgdc": "2.9.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate"
+    ],
+    "fgdc": {
+     "family": "2.9",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:bar",
+       "interval": 5.625
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "detachment-fault",
+   "group": "faults",
+   "kind": "line",
+   "title": "Detachment fault (sense of slip unspecified)",
+   "description": "Hachures on upper plate",
+   "references": {
+    "fgdc": "2.10.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate"
+    ],
+    "fgdc": {
+     "family": "2.10",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:hachure",
+       "interval": 1.875
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "fault-scarp",
+   "group": "faults",
+   "kind": "line",
+   "title": "Fault scarp",
+   "description": "Hachures point downscarp",
+   "references": {
+    "fgdc": "2.12.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "2.12",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:hachure",
+       "interval": 1.562,
+       "size": 5.026
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "geophysical-boundary",
+   "group": "geophysical-boundaries",
+   "kind": "line",
+   "title": "Boundary located by geophysical survey",
+   "description": "Letter code identifies the survey method (AM aeromagnetic, G gravity…); repeated along the line",
+   "references": {
+    "fgdc": "3.1.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "3.1",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.2
+      }
+     },
+     {
+      "label": {
+       "text": {
+        "property": "label",
+        "default": "AM"
+       },
+       "interval": 62.5,
+       "size": 3,
+       "offset": -2.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "lineament",
+   "group": "lineaments",
+   "kind": "line",
+   "title": "Lineament",
+   "references": {
+    "fgdc": "4.1.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "4.1",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.375,
+       "dash": [
+        4.5,
+        1.25
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "joint",
+   "group": "lineaments",
+   "kind": "line",
+   "title": "Joint",
+   "references": {
+    "fgdc": "4.2.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate"
+    ],
+    "fgdc": {
+     "family": "4.2",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.3
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "anticline",
+   "group": "folds",
+   "kind": "line",
+   "title": "Anticline",
+   "references": {
+    "fgdc": "5.1.1"
+   },
+   "line": {
+    "ink": "#ec008c",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "5.1",
+     "start": {
+      "1": 1,
+      "2": 9
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:fold-arrows-out",
+       "interval": 18.75
+      }
+     }
+    ],
+    "options": {
+     "2": {
+      "layers": [
+       {
+        "stroke": {
+         "width": 0.25
+        }
+       },
+       {
+        "place": {
+         "glyph": "line-decorations:fold-arrows-out-open",
+         "interval": 18.75
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "antiform",
+   "group": "folds",
+   "kind": "line",
+   "title": "Antiform",
+   "references": {
+    "fgdc": "5.2.1"
+   },
+   "line": {
+    "ink": "#ec008c",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate"
+    ],
+    "fgdc": {
+     "family": "5.2",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:fold-arrows-out-open",
+       "interval": 18.75
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "asymmetric-anticline",
+   "group": "folds",
+   "kind": "line",
+   "title": "Asymmetric anticline",
+   "description": "Beds are upright; shorter arrow indicates steeper limb",
+   "references": {
+    "fgdc": "5.3.1"
+   },
+   "line": {
+    "ink": "#ec008c",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "5.3",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:fold-arrows-out-asymmetric",
+       "interval": 18.75
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "syncline",
+   "group": "folds",
+   "kind": "line",
+   "title": "Syncline",
+   "references": {
+    "fgdc": "5.5.1"
+   },
+   "line": {
+    "ink": "#ec008c",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "5.5",
+     "start": {
+      "1": 1,
+      "2": 9
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:fold-arrows-in",
+       "interval": 18.75
+      }
+     }
+    ],
+    "options": {
+     "2": {
+      "layers": [
+       {
+        "stroke": {
+         "width": 0.25
+        }
+       },
+       {
+        "place": {
+         "glyph": "line-decorations:fold-arrows-in-open",
+         "interval": 18.75
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "synform",
+   "group": "folds",
+   "kind": "line",
+   "title": "Synform",
+   "references": {
+    "fgdc": "5.6.1"
+   },
+   "line": {
+    "ink": "#ec008c",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate"
+    ],
+    "fgdc": {
+     "family": "5.6",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:fold-arrows-in-open",
+       "interval": 18.75
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "asymmetric-syncline",
+   "group": "folds",
+   "kind": "line",
+   "title": "Asymmetric syncline",
+   "description": "Beds are upright; shorter arrow indicates steeper limb",
+   "references": {
+    "fgdc": "5.7.1"
+   },
+   "line": {
+    "ink": "#ec008c",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "5.7",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:fold-arrows-in-asymmetric",
+       "interval": 18.75
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "monocline",
+   "group": "folds",
+   "kind": "line",
+   "title": "Monocline",
+   "description": "Arrow shows direction of dip",
+   "references": {
+    "fgdc": "5.9.1"
+   },
+   "line": {
+    "ink": "#ec008c",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate"
+    ],
+    "fgdc": {
+     "family": "5.9",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.25
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:monocline-arrows",
+       "interval": 18.75
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "geophysical-contour-index",
+   "group": "contours",
+   "kind": "line",
+   "title": "Geophysical contour (index)",
+   "references": {
+    "fgdc": "11.1"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "11",
+     "start": {
+      "1": 1
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.325
+      }
+     },
+     {
+      "label": {
+       "text": {
+        "property": "label",
+        "default": "200"
+       },
+       "interval": 62.5,
+       "size": 3,
+       "offset": -2.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "geophysical-contour",
+   "group": "contours",
+   "kind": "line",
+   "title": "Geophysical contour (intermediate)",
+   "references": {
+    "fgdc": "11.6"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "11",
+     "start": {
+      "1": 6
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.15
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "geophysical-contour-depression",
+   "group": "contours",
+   "kind": "line",
+   "title": "Geophysical contour (index), closed low",
+   "description": "Hachures point into closed areas of lower values",
+   "references": {
+    "fgdc": "11.3"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": true,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "11",
+     "start": {
+      "1": 3
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.325
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:tick",
+       "interval": 2.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "structure-contour-index",
+   "group": "contours",
+   "kind": "line",
+   "title": "Structure contour, 1st surface (index)",
+   "references": {
+    "fgdc": "11.13"
+   },
+   "line": {
+    "ink": "#231f20",
+    "oriented": false,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "11",
+     "start": {
+      "1": 13
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.4
+      }
+     },
+     {
+      "label": {
+       "text": {
+        "property": "label",
+        "default": "600"
+       },
+       "interval": 62.5,
+       "size": 3,
+       "offset": -2.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "moraine-crest",
+   "group": "glacial",
+   "kind": "line",
+   "title": "Crest line of moraine, sense of symmetry unspecified",
+   "references": {
+    "fgdc": "13.10"
+   },
+   "line": {
+    "ink": "#00aeef",
+    "oriented": false,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "13",
+     "start": {
+      "1": 10,
+      "2": 11
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.2
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:dot",
+       "interval": 1.875
+      }
+     }
+    ],
+    "options": {
+     "2": {
+      "layers": [
+       {
+        "stroke": {
+         "width": 0.2
+        }
+       },
+       {
+        "place": {
+         "glyph": "line-decorations:tick",
+         "interval": 1.875
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "asymmetric-moraine-crest",
+   "group": "glacial",
+   "kind": "line",
+   "title": "Crest line of asymmetrical moraine",
+   "description": "Ticks point down steeper slope",
+   "references": {
+    "fgdc": "13.13"
+   },
+   "line": {
+    "ink": "#00aeef",
+    "oriented": true,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "13",
+     "start": {
+      "1": 13
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.2
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:tick",
+       "interval": 1.875,
+       "size": 3.617
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "esker",
+   "group": "glacial",
+   "kind": "line",
+   "title": "Esker or ice-channel deposit, transport direction known",
+   "description": "Chevrons point in direction of transport",
+   "references": {
+    "fgdc": "13.18"
+   },
+   "line": {
+    "ink": "#00aeef",
+    "oriented": false,
+    "locations": [
+     "accurate"
+    ],
+    "fgdc": {
+     "family": "13",
+     "start": {
+      "1": 18,
+      "2": 19
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.45
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:chevron",
+       "interval": 8.125
+      }
+     }
+    ],
+    "options": {
+     "2": {
+      "layers": [
+       {
+        "stroke": {
+         "width": 0.45
+        }
+       },
+       {
+        "place": {
+         "glyph": "line-decorations:chevron",
+         "interval": 4.375,
+         "size": 4.188
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "glacial-limit",
+   "group": "glacial",
+   "kind": "line",
+   "title": "Glacial limit or terminus",
+   "references": {
+    "fgdc": "13.49"
+   },
+   "line": {
+    "ink": "#00aeef",
+    "oriented": false,
+    "locations": [
+     "accurate",
+     "approximate",
+     "inferred",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "13",
+     "start": {
+      "1": 49
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.45
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "glacial-advance-limit",
+   "group": "glacial",
+   "kind": "line",
+   "title": "Limit of significant glacial advance",
+   "description": "Hachures on side of advancing ice",
+   "references": {
+    "fgdc": "13.58"
+   },
+   "line": {
+    "ink": "#00aeef",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "13",
+     "start": {
+      "1": 58
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.45
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:hachure",
+       "interval": 1.875
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "scoured-basin-margin",
+   "group": "glacial",
+   "kind": "line",
+   "title": "Margin of glacially scoured basin",
+   "description": "Hachures point into basin",
+   "references": {
+    "fgdc": "13.43"
+   },
+   "line": {
+    "ink": "#00aeef",
+    "oriented": true,
+    "locations": [
+     "accurate",
+     "approximate",
+     "concealed"
+    ],
+    "fgdc": {
+     "family": "13",
+     "start": {
+      "1": 43
+     }
+    },
+    "layers": [
+     {
+      "stroke": {
+       "width": 0.2
+      }
+     },
+     {
+      "place": {
+       "glyph": "line-decorations:hachure",
+       "interval": 1.562
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
